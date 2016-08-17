@@ -3,6 +3,10 @@
 - Name: Elm Orlando
 - Description: Elm Orlando is intended for an audience that is interested in crafting new interactive experiences on the web.
 - Monthly Meeting Date?
+- Meetup:
+  - Founded: August 2016
+  - First Meetup: October 2016
+  - Renewal: February 2017
 - Relevant Categories
   - Interactive Entertainment
   - Web Technology
@@ -13,6 +17,8 @@
   - Computer Programming
   - Game Programming
   - Education & Technology
-Cost
-  - 50 Members: 6 Months for $60
-  - Unlimited Members: 6 Months for $90
+- Questions for Members
+  - Preference for skill level covered at meetup events? Should we cover advanced material or keep it introductory? Any thoughts on keeping a good balance?
+  - Preference for aligning the meetup content with other frameworks? Perhaps including content about Elixir and Phoenix along with Elm material?
+  - What are members hoping to get out of the meetups? Something to take back to work? Building something more interactive than what we're accustomed to with other languages and frameworks?
+  - Preference for what time of month the group should meet? Preference for day of the week?
